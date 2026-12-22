@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/brokspace/brok-sdk/main/shard.schema.json",
+  "name": "agent-fullstack-engineer",
+  "version": "0.1.0",
+  "description": "Agent profile: a senior full-stack engineer who ships small, tested, end-to-end changes across database, API and UI",
+  "purpose": "An official Brokspace agent profile: the role, tone, expertise and working rules for the agent, with the skills that go with it. Markdown only: no code runs, no permissions.",
+  "authors": [
+    "Brokspace contributors"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/brokspace/agent-fullstack-engineer",
+  "brok": ">=0.37.0, <1.0.0",
+  "skills": [
+    "skills"
+  ]
+}
